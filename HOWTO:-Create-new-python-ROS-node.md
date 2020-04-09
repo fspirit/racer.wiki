@@ -1,4 +1,4 @@
 ```
 cd ~/racer/ros
-ros2 pkg create {node name} --dependencies rclpy {any other packages}
+ros2 pkg create <pkg-name> --dependencies [deps] --build-type ament_python
 ```
